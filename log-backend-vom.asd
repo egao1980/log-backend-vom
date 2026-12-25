@@ -1,9 +1,9 @@
 (defsystem "log-backend-vom"
-  :version "0.1.1"
+  :version "0.2.0"
   :description "vom backend for log-protocol"
   :author "Nikolai Matiushev"
   :license "MIT"
-  :depends-on ("log-protocol" "vom")
+  :depends-on ((:version "log-protocol" "0.2.0") "vom")
   :properties (:cl-repo (:ci (:sources (("vom" :ql)))))
   :serial t
   :pathname "src"
