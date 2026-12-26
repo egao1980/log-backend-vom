@@ -4,7 +4,6 @@
   :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "log-protocol" "0.2.0") "vom")
-  :properties (:cl-repo (:ci (:sources (("vom" :ql)))))
   :serial t
   :pathname "src"
   :components ((:file "package")
